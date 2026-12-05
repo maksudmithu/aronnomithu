@@ -4,7 +4,9 @@
     <meta charset="utf-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
     <meta name="color-scheme" content="light dark" />
-    <link rel="icon" href="data:," />
+    <link rel="icon" type="image/x-icon" href="assets/favicon.ico" />
+    <link rel="apple-touch-icon" href="assets/logo-icon.png" />
+    <meta property="og:image" content="https://aronnomithu.vercel.app/assets/aronno-mithu.jpg" />
     <title>Aronno Mithu · 2D Motion Graphic Animation Ads for DTC Brands</title>
     <meta name="description" content="2D motion graphic animation ads for DTC brands. 15, 30 and 60 second animated ads built from bold text, product visuals, icons and shapes. First cut in 2 to 3 working days from script approval and deposit, in 9:16, 1:1 and 16:9. From $200 per ad." />
     <meta property="og:title" content="Aronno Mithu · 2D Motion Graphic Animation Ads" />
@@ -69,6 +71,9 @@
       }
       .topbar-in { display: flex; align-items: center; gap: 18px; min-height: 60px; }
       .brand { font-weight: 800; letter-spacing: -0.01em; color: var(--ink); text-decoration: none; font-size: 1.02rem; white-space: nowrap; }
+      .brand { display: inline-flex; align-items: center; gap: 11px; }
+      .brand-mark { width: 40px; height: 40px; border-radius: 11px; display: block; }
+      .brand-text { display: block; }
       .brand span { display: block; font-size: 0.68rem; font-weight: 600; letter-spacing: 0.14em; text-transform: uppercase; color: var(--muted); }
       .topnav { margin-left: auto; display: flex; align-items: center; gap: 4px; flex-wrap: wrap; }
       .topnav a.navlink { color: var(--ink-soft); text-decoration: none; font-weight: 600; font-size: 0.92rem; padding: 10px 10px; min-height: 40px; display: inline-flex; align-items: center; }
@@ -313,6 +318,7 @@
       /* ---------- About ---------- */
       .about-grid { display: grid; grid-template-columns: 0.9fr 1.1fr; gap: 44px; align-items: start; }
       .about-card { background: var(--char); color: var(--on-dark); border-radius: var(--radius); padding: 30px 28px; }
+      .about-photo { width: 100%; height: auto; border-radius: 12px; display: block; margin-bottom: 20px; }
       .about-card .who { font-size: 1.5rem; font-weight: 800; letter-spacing: -0.01em; margin: 0 0 4px; }
       .about-card .role { color: var(--gold); font-weight: 700; font-size: 0.92rem; letter-spacing: 0.08em; text-transform: uppercase; margin: 0 0 18px; }
       .about-card ul { list-style: none; margin: 0; padding: 0; display: grid; gap: 12px; font-size: 0.97rem; color: var(--on-dark-soft); }
@@ -437,7 +443,7 @@
   <body>
     <header class="topbar">
       <div class="wrap topbar-in">
-        <a class="brand" href="#top">Aronno Mithu<span>2D Motion Graphic Ads</span></a>
+        <a class="brand" href="#top"><img class="brand-mark" src="assets/logo-icon.png" alt="Aronno Mithu logo" /><span class="brand-text">Aronno Mithu<span>2D Motion Graphic Ads</span></span></a>
         <nav class="topnav" aria-label="Main">
           <a class="navlink" href="#work">Work</a>
           <a class="navlink" href="#service">Service</a>
@@ -952,6 +958,7 @@
         <div class="wrap">
           <div class="about-grid">
             <div class="about-card">
+              <img class="about-photo" src="assets/aronno-mithu.jpg" alt="Aronno Mithu, 2D motion graphics animator" />
               <p class="who">Aronno Mithu</p>
               <p class="role">2D Motion Graphics Animator</p>
               <ul>
