@@ -162,7 +162,7 @@
         font-family: inherit; font-weight: 700; font-size: 0.9rem; cursor: pointer;
       }
       .filter-btn[aria-pressed="true"] { background: var(--navy); border-color: var(--navy); color: #fff; }
-      .work-grid { display: grid; grid-template-columns: repeat(2, 1fr); gap: 26px; }
+      .work-grid { display: grid; grid-template-columns: repeat(4, 1fr); gap: 26px; }
       .card {
         background: var(--surface); border: 1px solid var(--line); border-radius: var(--radius);
         overflow: hidden; display: flex; flex-direction: column;
@@ -415,6 +415,9 @@
       .player-foot a { color: var(--gold); font-weight: 700; font-size: 0.9rem; text-decoration: none; display: inline-flex; align-items: center; min-height: 36px; }
       .player-foot a:hover { text-decoration: underline; }
 
+      @media (max-width: 1100px) {
+        .work-grid { grid-template-columns: repeat(2, 1fr); }
+      }
       @media (max-width: 900px) {
         .hero-in { grid-template-columns: 1fr; padding-top: 48px; padding-bottom: 56px; }
         .work-grid, .price-grid, .lengths, .calc-grid { grid-template-columns: 1fr; }
@@ -500,7 +503,7 @@
         <div class="wrap">
           <div class="sec-head">
             <h2>The work</h2>
-            <p>17 finished ads for 14 brands, each card showing the actual product the ad was built around, with the concept behind it. Spec ads are pieces I created on my own initiative for real products, so you can judge the quality before you spend anything. Tap Watch the Ad on any card and the ad plays right here on this page.</p>
+            <p>21 finished ads for 18 brands, each card showing the product the ad was built around, with the concept behind it. Spec ads are pieces I created on my own initiative for real products, so you can judge the quality before you spend anything. Tap Watch the Ad on any card and the ad plays right here on this page.</p>
           </div>
           <div class="filters" role="group" aria-label="Filter work">
             <button class="filter-btn" type="button" data-filter="all" aria-pressed="true">All work</button>
@@ -520,7 +523,7 @@
                 <p class="concept">&ldquo;The $375,000 Jersey&rdquo;</p>
                 <div class="meta-row"><span class="meta-chip">30 sec</span><span class="meta-chip">Vertical 9:16</span><span class="meta-chip">Sports collectibles</span></div>
                 <div class="card-actions">
-                  <button class="watch-link" type="button" data-play="stall-and-dean" data-brand="Stall and Dean" data-folder="https://drive.google.com/drive/folders/1vcyb4WKJG8hugLC00CQKbwkc3kwEgzUa?usp=sharing"><svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M8 5.5v13l11-6.5z"/></svg>Watch the Ad</button>
+                  <button class="watch-link" type="button" data-play="stall-and-dean" data-brand="Stall and Dean"><svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M8 5.5v13l11-6.5z"/></svg>Watch the Ad</button>
                 </div>
               </div>
             </article>
@@ -539,7 +542,7 @@
                 <p class="concept">&ldquo;Carried with intention.&rdquo;</p>
                 <div class="meta-row"><span class="meta-chip">30 sec</span><span class="meta-chip">9:16 · 1:1 · 16:9</span><span class="meta-chip">Designer fashion</span></div>
                 <div class="card-actions">
-                  <button class="watch-link" type="button" data-play="adonis-king" data-brand="Shop Adonis King" data-folder="https://drive.google.com/drive/folders/16m7y24NxspUrJL3AWwZm_T51JVBU5uy8?usp=sharing"><svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M8 5.5v13l11-6.5z"/></svg>Watch the Ad</button>
+                  <button class="watch-link" type="button" data-play="adonis-king" data-brand="Shop Adonis King"><svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M8 5.5v13l11-6.5z"/></svg>Watch the Ad</button>
                 </div>
               </div>
             </article>
@@ -555,7 +558,7 @@
                 <p class="concept">&ldquo;When your gut feels better, your brain follows.&rdquo;</p>
                 <div class="meta-row"><span class="meta-chip">30 sec</span><span class="meta-chip">9:16 · 1:1 · 16:9</span><span class="meta-chip">Health and wellness</span></div>
                 <div class="card-actions">
-                  <button class="watch-link" type="button" data-play="neuro-fiber" data-brand="Neuro Fiber Health" data-folder="https://drive.google.com/drive/folders/19Bslx0LQvKDfVEFjVNzg0XbA-OxpBiIA?usp=sharing"><svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M8 5.5v13l11-6.5z"/></svg>Watch the Ad</button>
+                  <button class="watch-link" type="button" data-play="neuro-fiber" data-brand="Neuro Fiber Health"><svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M8 5.5v13l11-6.5z"/></svg>Watch the Ad</button>
                 </div>
               </div>
             </article>
@@ -574,7 +577,7 @@
                 <p class="concept">&ldquo;One shake. Everything you need.&rdquo;</p>
                 <div class="meta-row"><span class="meta-chip">30 sec</span><span class="meta-chip">9:16 · 1:1 · 16:9</span><span class="meta-chip">Nutrition</span></div>
                 <div class="card-actions">
-                  <button class="watch-link" type="button" data-play="hlth-plus" data-brand="HLTH Plus" data-folder="https://drive.google.com/drive/folders/1V9vpdKPNASsH5sa7bAyqd79J2uYjOOQF?usp=sharing"><svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M8 5.5v13l11-6.5z"/></svg>Watch the Ad</button>
+                  <button class="watch-link" type="button" data-play="hlth-plus" data-brand="HLTH Plus"><svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M8 5.5v13l11-6.5z"/></svg>Watch the Ad</button>
                 </div>
               </div>
             </article>
@@ -593,7 +596,7 @@
                 <p class="concept">A 30 second product video built around raw training energy and the STRONG name.</p>
                 <div class="meta-row"><span class="meta-chip">30 sec</span><span class="meta-chip">Vertical 9:16</span><span class="meta-chip">Fitness equipment</span></div>
                 <div class="card-actions">
-                  <button class="watch-link" type="button" data-play="inertia-wave" data-brand="Inertia Wave" data-folder="https://drive.google.com/drive/folders/1EiEU62ZsiQ5RD7bIe6D0hR4UivhDHEfr"><svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M8 5.5v13l11-6.5z"/></svg>Watch the Ad</button>
+                  <button class="watch-link" type="button" data-play="inertia-wave" data-brand="Inertia Wave"><svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M8 5.5v13l11-6.5z"/></svg>Watch the Ad</button>
                 </div>
               </div>
             </article>
@@ -612,7 +615,7 @@
                 <p class="concept">&ldquo;Know what&rsquo;s in your ink&rdquo;</p>
                 <div class="meta-row"><span class="meta-chip">30 sec</span><span class="meta-chip">Product video edit</span><span class="meta-chip">Tattoo supplies</span></div>
                 <div class="card-actions">
-                  <button class="watch-link" type="button" data-play="ancient-ink" data-brand="Ancient Ink" data-folder="https://drive.google.com/drive/folders/1y4c-hu36SHG2y8eNTQUTTvgAy8t62Mw4?usp=sharing"><svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M8 5.5v13l11-6.5z"/></svg>Watch the Ad</button>
+                  <button class="watch-link" type="button" data-play="ancient-ink" data-brand="Ancient Ink"><svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M8 5.5v13l11-6.5z"/></svg>Watch the Ad</button>
                 </div>
               </div>
             </article>
@@ -631,7 +634,7 @@
                 <p class="concept">&ldquo;Load. Set. Breathe.&rdquo; An evening ritual shown through vapour, aroma and calm pacing.</p>
                 <div class="meta-row"><span class="meta-chip">2 videos in folder</span><span class="meta-chip">Motion graphics + UGC style</span><span class="meta-chip">Wellness tech</span></div>
                 <div class="card-actions">
-                  <button class="watch-link" type="button" data-play="air-tea" data-brand="Air Tea Company" data-folder="https://drive.google.com/drive/folders/1Uh4R58_jT-rr9y5vTwNsQ7wkUzk19npa"><svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M8 5.5v13l11-6.5z"/></svg>Watch the Ads</button>
+                  <button class="watch-link" type="button" data-play="air-tea" data-brand="Air Tea Company"><svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M8 5.5v13l11-6.5z"/></svg>Watch the Ads</button>
                 </div>
               </div>
             </article>
@@ -650,7 +653,7 @@
                 <p class="concept">&ldquo;Gluten-free waffles you don&rsquo;t have to pretend to like.&rdquo;</p>
                 <div class="meta-row"><span class="meta-chip">30 sec</span><span class="meta-chip">Vertical 9:16</span><span class="meta-chip">2 versions in folder</span><span class="meta-chip">Food</span></div>
                 <div class="card-actions">
-                  <button class="watch-link" type="button" data-play="unwaffle" data-brand="Eat Unwaffle" data-folder="https://drive.google.com/drive/folders/17nu7WncD7fEe0yFTeiZRGcUD9S4Nsaom"><svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M8 5.5v13l11-6.5z"/></svg>Watch the Ads</button>
+                  <button class="watch-link" type="button" data-play="unwaffle" data-brand="Eat Unwaffle"><svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M8 5.5v13l11-6.5z"/></svg>Watch the Ads</button>
                 </div>
               </div>
             </article>
@@ -669,7 +672,7 @@
                 <p class="concept">One touch, 30 drink selections, up to 500 drinks a day, running 24/7.</p>
                 <div class="meta-row"><span class="meta-chip">45 sec</span><span class="meta-chip">Vertical 9:16</span><span class="meta-chip">Coffee machines · B2B</span></div>
                 <div class="card-actions">
-                  <button class="watch-link" type="button" data-play="one-touch" data-brand="One Touch Drinks" data-folder="https://drive.google.com/drive/folders/1QOYQTHuoIp9i56stS8HwXDL_wye9sDLX"><svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M8 5.5v13l11-6.5z"/></svg>Watch the Ad</button>
+                  <button class="watch-link" type="button" data-play="one-touch" data-brand="One Touch Drinks"><svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M8 5.5v13l11-6.5z"/></svg>Watch the Ad</button>
                 </div>
               </div>
             </article>
@@ -688,7 +691,7 @@
                 <p class="concept">The HealthAssist Watch and what it does, explained clearly in 30 seconds.</p>
                 <div class="meta-row"><span class="meta-chip">30 sec</span><span class="meta-chip">Vertical 9:16</span><span class="meta-chip">Health tech</span></div>
                 <div class="card-actions">
-                  <button class="watch-link" type="button" data-play="wellcare" data-brand="WellCare Today" data-folder="https://drive.google.com/drive/folders/1_CAzhaMxB1STBN1tcP4A04Mg_x5IwtIT"><svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M8 5.5v13l11-6.5z"/></svg>Watch the Ad</button>
+                  <button class="watch-link" type="button" data-play="wellcare" data-brand="WellCare Today"><svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M8 5.5v13l11-6.5z"/></svg>Watch the Ad</button>
                 </div>
               </div>
             </article>
@@ -707,7 +710,7 @@
                 <p class="concept">&ldquo;Stop wrestling your plants. Spin them.&rdquo;</p>
                 <div class="meta-row"><span class="meta-chip">30 sec</span><span class="meta-chip">Vertical 9:16</span><span class="meta-chip">Home and garden</span></div>
                 <div class="card-actions">
-                  <button class="watch-link" type="button" data-play="rooted-intellect" data-brand="Rooted Intellect" data-folder="https://drive.google.com/drive/folders/1Uipl8CzKSDc24DxypoRbYbSJUXUztCYn"><svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M8 5.5v13l11-6.5z"/></svg>Watch the Ad</button>
+                  <button class="watch-link" type="button" data-play="rooted-intellect" data-brand="Rooted Intellect"><svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M8 5.5v13l11-6.5z"/></svg>Watch the Ad</button>
                 </div>
               </div>
             </article>
@@ -726,7 +729,7 @@
                 <p class="concept">A new boutique box every season, styled for your dog.</p>
                 <div class="meta-row"><span class="meta-chip">30 sec</span><span class="meta-chip">Vertical 9:16</span><span class="meta-chip">Pet care</span></div>
                 <div class="card-actions">
-                  <button class="watch-link" type="button" data-play="bark-style" data-brand="The Bark And Style" data-folder="https://drive.google.com/drive/folders/1XicIlPVqqAgd91AfLEYK5m4ajuUMaeoe"><svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M8 5.5v13l11-6.5z"/></svg>Watch the Ad</button>
+                  <button class="watch-link" type="button" data-play="bark-style" data-brand="The Bark And Style"><svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M8 5.5v13l11-6.5z"/></svg>Watch the Ad</button>
                 </div>
               </div>
             </article>
@@ -745,7 +748,7 @@
                 <p class="concept">&ldquo;Feminine without the fuss&rdquo;: one dress, from the school run to a candle-lit dinner.</p>
                 <div class="meta-row"><span class="meta-chip">30 sec</span><span class="meta-chip">Vertical 9:16</span><span class="meta-chip">Women&rsquo;s fashion</span></div>
                 <div class="card-actions">
-                  <button class="watch-link" type="button" data-play="casey-marks" data-brand="Casey Marks" data-folder="https://drive.google.com/drive/folders/1dZJAPIAYXSqnlvqDo0MliaTcbCKx9lMJ"><svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M8 5.5v13l11-6.5z"/></svg>Watch the Ad</button>
+                  <button class="watch-link" type="button" data-play="casey-marks" data-brand="Casey Marks"><svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M8 5.5v13l11-6.5z"/></svg>Watch the Ad</button>
                 </div>
               </div>
             </article>
@@ -764,10 +767,74 @@
                 <p class="concept">The same product told two ways: a motion graphics cut and a UGC style cut.</p>
                 <div class="meta-row"><span class="meta-chip">2 videos in folder</span><span class="meta-chip">Motion graphics + UGC style</span><span class="meta-chip">Health supplements</span></div>
                 <div class="card-actions">
-                  <button class="watch-link" type="button" data-play="bold-botanica" data-brand="Bold Botanica" data-folder="https://drive.google.com/drive/folders/1yarVSuHawQMZY8FdKvcQziEfzNc3vC4-"><svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M8 5.5v13l11-6.5z"/></svg>Watch the Ads</button>
+                  <button class="watch-link" type="button" data-play="bold-botanica" data-brand="Bold Botanica"><svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M8 5.5v13l11-6.5z"/></svg>Watch the Ads</button>
                 </div>
               </div>
             </article>
+            <article class="card" data-type="spec">
+              <div class="card-media">
+                <img src="assets/products/frame-from-the-electrochew-spec-ad-showi.webp" alt="Frame from the ElectroChew spec ad showing the electrolytes in each serving" loading="lazy" />
+                <span class="badge">Spec ad</span>
+              </div>
+              <div class="card-body">
+                <h3>ElectroChew</h3>
+                <p class="product">Electrolyte chewing gum</p>
+                <p class="concept">&ldquo;Your sports drink, minus the bottle.&rdquo;</p>
+                <div class="meta-row"><span class="meta-chip">30 sec</span><span class="meta-chip">Vertical 9:16</span><span class="meta-chip">Sports nutrition</span></div>
+                <div class="card-actions">
+                  <button class="watch-link" type="button" data-play="electrochew" data-brand="ElectroChew"><svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M8 5.5v13l11-6.5z"/></svg>Watch the Ad</button>
+                </div>
+              </div>
+            </article>
+
+            <article class="card" data-type="spec">
+              <div class="card-media">
+                <img src="assets/products/frame-from-the-hip-kit-spec-ad-showing-t.webp" alt="Frame from the HiP Kit spec ad showing the 3-stage filtration of the portable air purifier" loading="lazy" />
+                <span class="badge">Spec ad</span>
+              </div>
+              <div class="card-body">
+                <h3>Higher Innovation</h3>
+                <p class="product">HiP Kit portable air purifier, $150</p>
+                <p class="concept">&ldquo;Clean air doesn&rsquo;t stay in one room.&rdquo;</p>
+                <div class="meta-row"><span class="meta-chip">30 sec</span><span class="meta-chip">Vertical 9:16</span><span class="meta-chip">Home & wellness</span></div>
+                <div class="card-actions">
+                  <button class="watch-link" type="button" data-play="hip-kit" data-brand="Higher Innovation"><svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M8 5.5v13l11-6.5z"/></svg>Watch the Ad</button>
+                </div>
+              </div>
+            </article>
+
+            <article class="card" data-type="spec">
+              <div class="card-media">
+                <img src="assets/products/frame-from-the-drink-cq-spec-ad-showing-.webp" alt="Frame from the Drink CQ spec ad showing the Blackberry Lemon Lime Spritzer can" loading="lazy" />
+                <span class="badge">Spec ad</span>
+              </div>
+              <div class="card-body">
+                <h3>Drink CQ</h3>
+                <p class="product">CQ Spritzer, THC-infused cannabis drink, 5mg THC per can</p>
+                <p class="concept">&ldquo;One can = one dose.&rdquo;</p>
+                <div class="meta-row"><span class="meta-chip">35 sec</span><span class="meta-chip">Vertical 9:16</span><span class="meta-chip">Beverages</span></div>
+                <div class="card-actions">
+                  <button class="watch-link" type="button" data-play="drink-cq" data-brand="Drink CQ"><svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M8 5.5v13l11-6.5z"/></svg>Watch the Ad</button>
+                </div>
+              </div>
+            </article>
+
+            <article class="card" data-type="spec">
+              <div class="card-media">
+                <img src="assets/products/frame-from-the-core-impact-spec-ad-showi.webp" alt="Frame from the Core Impact spec ad showing the app with muscle heat maps" loading="lazy" />
+                <span class="badge">Spec ad</span>
+              </div>
+              <div class="card-body">
+                <h3>Core Impact</h3>
+                <p class="product">COREIMPACT PERFORMANCE kit, smart compression gear with EMG sensors, $699</p>
+                <p class="concept">&ldquo;You can&rsquo;t fix what you can&rsquo;t see.&rdquo;</p>
+                <div class="meta-row"><span class="meta-chip">30 sec</span><span class="meta-chip">Vertical 9:16</span><span class="meta-chip">Sports tech</span></div>
+                <div class="card-actions">
+                  <button class="watch-link" type="button" data-play="core-impact" data-brand="Core Impact"><svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M8 5.5v13l11-6.5z"/></svg>Watch the Ad</button>
+                </div>
+              </div>
+            </article>
+
 
           </div>
           <div class="spec-note">
@@ -1187,7 +1254,6 @@
         </div>
         <div class="player-foot">
           <span class="now" id="playerNow"></span>
-          <a id="playerDrive" href="#" target="_blank" rel="noopener">Open in Google Drive</a>
         </div>
       </div>
     </div>
@@ -1242,7 +1308,11 @@
           "bold-botanica": [
             { label: "Motion graphics ad", file: "assets/videos/Bold-Botanica-Motion-Graphics-Ad.mp4" },
             { label: "UGC style ad", file: "assets/videos/Bold-Botanica-UGC-Ad.mp4" }
-          ]
+          ],
+          "electrochew": [{ label: "30 sec ad", file: "assets/videos/ElectroChew_30s_Meta_9x16.mp4" }],
+          "hip-kit": [{ label: "30 sec ad", file: "assets/videos/HiP_Kit_Meta_Ad_30s.mp4" }],
+          "drink-cq": [{ label: "35 sec ad", file: "assets/videos/CQ_Spritzers_Commercial_Ad.mp4" }],
+          "core-impact": [{ label: "30 sec ad", file: "assets/videos/COREIMPACT_PERFORMANCE_30s_Meta_9x16.mp4" }]
         };
         var player = document.getElementById("adPlayer");
         var playerVideo = document.getElementById("playerVideo");
@@ -1252,7 +1322,6 @@
         var playerTitle = document.getElementById("playerTitle");
         var playerTabs = document.getElementById("playerTabs");
         var playerNow = document.getElementById("playerNow");
-        var playerDrive = document.getElementById("playerDrive");
         var playerClose = document.getElementById("playerClose");
         var lastTrigger = null;
         var loadTimer = null;
@@ -1273,7 +1342,7 @@
           if (loadTimer) { clearTimeout(loadTimer); }
           loadTimer = setTimeout(function () {
             if (playerVideo.readyState < 3) {
-              showStatus("Still loading. Slow connection? You can also watch it in Google Drive below.", true);
+              showStatus("Still loading. Slow connection? Please wait a moment, it will start when enough has loaded.", true);
             }
           }, 20000);
           playerVideo.src = v.file;
@@ -1288,14 +1357,13 @@
         playerVideo.addEventListener("playing", hideStatus);
         playerVideo.addEventListener("error", function () {
           if (!playerVideo.getAttribute("src")) { return; }
-          showStatus("This ad could not load here. Watch it in Google Drive using the link below.", false);
+          showStatus("This ad could not load here. Please try again, or check your connection.", false);
         }, true);
         function openPlayer(btn) {
           var videos = ADS[btn.getAttribute("data-play")];
           if (!videos || !videos.length) { return; }
           lastTrigger = btn;
           playerTitle.textContent = btn.getAttribute("data-brand") || "Ad";
-          playerDrive.href = btn.getAttribute("data-folder") || "#";
           playerTabs.innerHTML = "";
           if (videos.length > 1) {
             playerTabs.hidden = false;
